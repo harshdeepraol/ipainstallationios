@@ -1,0 +1,169 @@
+// !$*UTF8*$!
+{
+  archiveVersion = 1;
+  classes = {};
+  objectVersion = 56;
+  objects = {
+
+/* Begin PBXBuildFile section */
+    A10000000000000000000001 /* WelcomeSirApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000001 /* WelcomeSirApp.swift */; };
+    A10000000000000000000002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000002 /* ContentView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+    B10000000000000000000001 /* WelcomeSirApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeSirApp.swift; sourceTree = "<group>"; };
+    B10000000000000000000002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+    B10000000000000000000003 /* WelcomeSir.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WelcomeSir.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+    C10000000000000000000001 = {
+      isa = PBXGroup;
+      children = (
+        C10000000000000000000002 /* WelcomeSir */,
+        C10000000000000000000003 /* Products */,
+      );
+      sourceTree = "<group>";
+    };
+    C10000000000000000000002 /* WelcomeSir */ = {
+      isa = PBXGroup;
+      path = WelcomeSir;
+      sourceTree = "<group>";
+      children = (
+        B10000000000000000000001 /* WelcomeSirApp.swift */,
+        B10000000000000000000002 /* ContentView.swift */,
+      );
+    };
+    C10000000000000000000003 /* Products */ = {
+      isa = PBXGroup;
+      name = Products;
+      sourceTree = "<group>";
+      children = (B10000000000000000000003 /* WelcomeSir.app */);
+    };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+    D10000000000000000000001 /* WelcomeSir */ = {
+      isa = PBXNativeTarget;
+      buildConfigurationList = E10000000000000000000001 /* Build configuration list for PBXNativeTarget "WelcomeSir" */;
+      buildPhases = (
+        F10000000000000000000001 /* Sources */,
+        F10000000000000000000002 /* Frameworks */,
+        F10000000000000000000003 /* Resources */,
+      );
+      buildRules = ();
+      dependencies = ();
+      name = WelcomeSir;
+      productName = WelcomeSir;
+      productReference = B10000000000000000000003 /* WelcomeSir.app */;
+      productType = "com.apple.product-type.application";
+    };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+    A20000000000000000000001 /* Project object */ = {
+      isa = PBXProject;
+      attributes = {
+        BuildIndependentTargetsInParallel = 1;
+        LastUpgradeCheck = 1600;
+        TargetAttributes = {
+          D10000000000000000000001 = { CreatedOnToolsVersion = 16.0; };
+        };
+      };
+      buildConfigurationList = E10000000000000000000002 /* Build configuration list for PBXProject "WelcomeSir" */;
+      compatibilityVersion = "Xcode 14.0";
+      developmentRegion = en;
+      hasScannedForEncodings = 0;
+      knownRegions = (en, Base);
+      mainGroup = C10000000000000000000001;
+      productRefGroup = C10000000000000000000003 /* Products */;
+      projectDirPath = "";
+      projectRoot = "";
+      targets = (D10000000000000000000001 /* WelcomeSir */);
+    };
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+    F10000000000000000000001 /* Sources */ = {
+      isa = PBXSourcesBuildPhase;
+      buildActionMask = 2147483647;
+      files = (
+        A10000000000000000000001 /* WelcomeSirApp.swift in Sources */,
+        A10000000000000000000002 /* ContentView.swift in Sources */,
+      );
+      runOnlyForDeploymentPostprocessing = 0;
+    };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXFrameworksBuildPhase section */
+    F10000000000000000000002 /* Frameworks */ = {isa = PBXFrameworksBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXResourcesBuildPhase section */
+    F10000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+    E20000000000000000000001 /* Debug */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+        CODE_SIGN_STYLE = Automatic;
+        CURRENT_PROJECT_VERSION = 1;
+        GENERATE_INFOPLIST_FILE = YES;
+        INFOPLIST_KEY_CFBundleDisplayName = "Welcome Sir";
+        INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+        IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+        MARKETING_VERSION = 1.0;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.WelcomeSir;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        SWIFT_VERSION = 5.0;
+        TARGETED_DEVICE_FAMILY = "1";
+      };
+      name = Debug;
+    };
+    E20000000000000000000002 /* Release */ = {
+      isa = XCBuildConfiguration;
+      buildSettings = {
+        ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+        CODE_SIGN_STYLE = Automatic;
+        CURRENT_PROJECT_VERSION = 1;
+        GENERATE_INFOPLIST_FILE = YES;
+        INFOPLIST_KEY_CFBundleDisplayName = "Welcome Sir";
+        INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+        IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+        MARKETING_VERSION = 1.0;
+        PRODUCT_BUNDLE_IDENTIFIER = com.example.WelcomeSir;
+        PRODUCT_NAME = "$(TARGET_NAME)";
+        SDKROOT = iphoneos;
+        SWIFT_VERSION = 5.0;
+        TARGETED_DEVICE_FAMILY = "1";
+      };
+      name = Release;
+    };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+    E10000000000000000000001 /* Build configuration list for PBXNativeTarget "WelcomeSir" */ = {
+      isa = XCConfigurationList;
+      buildConfigurations = (
+        E20000000000000000000001 /* Debug */,
+        E20000000000000000000002 /* Release */,
+      );
+      defaultConfigurationIsVisible = 0;
+      defaultConfigurationName = Release;
+    };
+    E10000000000000000000002 /* Build configuration list for PBXProject "WelcomeSir" */ = {
+      isa = XCConfigurationList;
+      buildConfigurations = (
+        E20000000000000000000001 /* Debug */,
+        E20000000000000000000002 /* Release */,
+      );
+      defaultConfigurationIsVisible = 0;
+      defaultConfigurationName = Release;
+    };
+/* End XCConfigurationList section */
+  };
+  rootObject = A20000000000000000000001 /* Project object */;
+}
